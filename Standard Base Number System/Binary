@@ -1,1 +1,20 @@
 
+class nortry{
+    public static void main(String []args){
+              
+        int num = 100;
+String binary = Integer.toBinaryString(num); // "1100100"
+String hex = Integer.toHexString(num);       // "64"
+
+
+System.out.println(binary);
+System.out.println(hex);
+// Parse any base (up to base-36) back to decimal using a radix
+int fromBase = Integer.parseInt("64", 16);   
+
+     System.out.println(fromBase);
+// 100
+
+    
+}
+    }
