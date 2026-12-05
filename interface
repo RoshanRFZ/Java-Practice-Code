@@ -1,0 +1,32 @@
+class Dog implements brids{
+
+    private int num = 10;
+    private String name = "ironman";
+
+   public void d(){
+      System.out.println(num);
+      System.out.println(name);
+   }
+
+
+}
+
+interface brids{
+     default void sound(){
+         int time = 5;
+         String you ="fall in";
+         System.out.println(time);
+         System.out.println(you);
+     }
+
+
+}
+
+public class Time {
+    public static void main(String[] args){
+        Dog bs = new Dog();
+        bs.sound();
+        
+
+}
+}
