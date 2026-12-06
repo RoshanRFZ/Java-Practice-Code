@@ -1,0 +1,22 @@
+
+public class Car {
+ 
+      class Car_1{
+            
+          void cardetails(){
+                String car_Name = "Scrpio";
+                int car_Model =2017;
+                float car_Rate = 2000000f;
+            System.out.println(car_Name);
+            System.out.println(car_Model);
+            System.out.println(car_Rate);
+          }
+
+       }
+ 
+        public static void main(String []args){
+               Car mycar = new Car();
+               Car_1 Car_details = mycar.new Car_1();
+                Car_details.cardetails();
+        }
+}
